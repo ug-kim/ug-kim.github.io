@@ -1,1 +1,3 @@
-This is the source code to Jon Barron's public academic website: https://jonbarron.info/. Feel free to clone this code for your own personal use.
+Source code for Yu-Ji Kim's academic website: https://ug-kim.github.io/.
+
+Website template from [Jon Barron](https://github.com/jonbarron/jonbarron_website).
